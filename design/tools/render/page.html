@@ -1,0 +1,154 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>kitchen render</title>
+<style>html,body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">
+{ "imports": { "three": "/three/build/three.module.js", "three/addons/": "/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { RectAreaLightUniformsLib } from 'three/addons/lights/RectAreaLightUniformsLib.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { GTAOPass } from 'three/addons/postprocessing/GTAOPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { toCreasedNormals } from 'three/addons/utils/BufferGeometryUtils.js';
+
+RectAreaLightUniformsLib.init();
+const loader = new GLTFLoader();
+const load = (url) => new Promise((res, rej) => loader.load(url, res, undefined, rej));
+
+// job: {width,height, shell_glb, glbs[], shell:{wall,floor,ceiling,beam}, lights[], windows[], camera:{pos,target,fov},
+//       mode:'interior'|'cutaway', cut, exposure, hide_nodes[]}  (all positions already in glTF metres)
+window.renderJob = async function (job) {
+  const W = job.width, H = job.height;
+  const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+  renderer.setPixelRatio(1);
+  renderer.setSize(W, H);
+  renderer.toneMapping = THREE.NeutralToneMapping;
+  renderer.toneMappingExposure = job.exposure ?? 1.0;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  document.body.appendChild(renderer.domElement);
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(job.sky ?? '#e4e8ea');
+  const pmrem = new THREE.PMREMGenerator(renderer);
+  scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+  scene.environmentIntensity = job.env ?? 0.55;
+
+  const planes = job.mode === 'cutaway' ? [new THREE.Plane(new THREE.Vector3(0, -1, 0), job.cut ?? 2.45)] : [];
+  renderer.clippingPlanes = planes;
+
+  const col = (h) => new THREE.Color(h);
+  const shellMat = {
+    wall: new THREE.MeshStandardMaterial({ color: col(job.shell.wall), roughness: 0.92 }),
+    beam: new THREE.MeshStandardMaterial({ color: col(job.shell.beam), roughness: 0.92 }),
+    floor: new THREE.MeshStandardMaterial({ color: col(job.shell.floor), roughness: job.floor_rough ?? 0.6 }),
+    other_floor: new THREE.MeshStandardMaterial({ color: col(job.shell.other_floor ?? '#cfc7ba'), roughness: 0.7 }),
+    ctx: new THREE.MeshStandardMaterial({ color: col('#d8d3cb'), roughness: 0.9 }),
+    glass: new THREE.MeshPhysicalMaterial({ color: col('#dfe8ec'), roughness: 0.05, transparent: true, opacity: 0.12, depthWrite: false }),
+  };
+  const roleOf = {
+    wall: 'wall', newwall: 'wall', col: 'wall', beam: 'beam', kitchen: 'floor', dining: 'other_floor',
+    outside: 'other_floor', wet: 'other_floor', stair: 'ctx', ctx: 'ctx', glass: 'glass',
+  };
+  const shell = await load(job.shell_glb);
+  shell.scene.traverse((o) => {
+    if (!o.isMesh) return;
+    const nm = (o.name || o.parent?.name || '').toLowerCase();
+    const key = Object.keys(roleOf).find((k) => nm === k || nm.startsWith(k)) ?? 'ctx';
+    if ((job.hide_nodes || []).includes(key)) { o.visible = false; return; }
+    o.material = shellMat[roleOf[key]];
+    o.castShadow = key !== 'glass';
+    o.receiveShadow = true;
+  });
+  scene.add(shell.scene);
+
+  for (const url of job.glbs) {
+    const g = await load(url);
+    g.scene.traverse((o) => {
+      if (!o.isMesh) return;
+      if (!o.geometry.attributes.normal) { o.geometry = toCreasedNormals(o.geometry, Math.PI / 7); o.material.flatShading = false; o.material.needsUpdate = true; }
+      o.castShadow = true; o.receiveShadow = true;
+      const m = o.material;
+      if (m && m.emissive && (m.emissive.r + m.emissive.g + m.emissive.b) > 0.01) {
+        m.emissiveIntensity = job.emissive ?? 2.2; o.castShadow = false;
+      }
+      if (m && m.name && /glass/i.test(m.name)) { m.transparent = true; m.opacity = Math.min(m.opacity ?? 1, 0.55); }
+    });
+    scene.add(g.scene);
+  }
+
+  if (job.mode !== 'cutaway' && job.ceiling) {
+    const c = job.ceiling;
+    const geo = new THREE.PlaneGeometry(c.x1 - c.x0, c.z1 - c.z0);
+    const m = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ color: col(job.shell.ceiling), roughness: 0.95, side: THREE.DoubleSide }));
+    m.rotation.x = Math.PI / 2;
+    m.position.set((c.x0 + c.x1) / 2, c.y, (c.z0 + c.z1) / 2);
+    m.receiveShadow = true;
+    scene.add(m);
+  }
+
+  // daylight: north sky through each window (no sun) + a soft shadowing key from the same side
+  for (const w of job.windows) {
+    const L = new THREE.RectAreaLight(col(job.sky_light ?? '#e9eef2'), job.window_nits ?? 7, w.width, w.height);
+    L.position.set(...w.center);
+    L.lookAt(...w.look);
+    scene.add(L);
+  }
+  if (job.key) {
+    const d = new THREE.DirectionalLight(col(job.key.color), job.key.intensity);
+    d.position.set(...job.key.pos); d.target.position.set(...job.key.target);
+    d.castShadow = true;
+    d.shadow.mapSize.set(4096, 4096);
+    const s = d.shadow.camera; s.left = -7; s.right = 7; s.top = 7; s.bottom = -7; s.near = 0.1; s.far = 40;
+    d.shadow.radius = 6; d.shadow.blurSamples = 16; d.shadow.bias = -0.0004; d.shadow.normalBias = 0.02;
+    scene.add(d); scene.add(d.target);
+  }
+  scene.add(new THREE.HemisphereLight(col('#f3efe8'), col('#b9a993'), job.hemi ?? 0.35));
+
+  for (const l of job.lights) {
+    const c = col(l.color);
+    if (l.type === 'point') {
+      const p = new THREE.PointLight(c, (job.pendant_cd ?? 28) * (l.intensity ?? 1), 0, 2);
+      p.position.set(...l.pos); scene.add(p);
+    } else if (l.type === 'spot') {
+      const s = new THREE.SpotLight(c, (job.spot_cd ?? 55) * (l.intensity ?? 1), 0, Math.PI / 5.5, 0.6, 2);
+      s.position.set(...l.pos); s.target.position.set(l.pos[0], 0, l.pos[2]);
+      scene.add(s); scene.add(s.target);
+    } else if (l.type === 'rect') {
+      const r = new THREE.RectAreaLight(c, (job.strip_nits ?? 22) * (l.intensity ?? 1), Math.max(l.size[0], 0.02), Math.max(l.size[1], 0.02));
+      r.position.set(...l.pos);
+      r.lookAt(l.pos[0], l.facing === 'up' ? l.pos[1] + 1 : l.pos[1] - 1, l.pos[2]);
+      scene.add(r);
+    }
+  }
+
+  const cam = new THREE.PerspectiveCamera(job.camera.fov, W / H, 0.05, 80);
+  cam.position.set(...job.camera.pos);
+  cam.lookAt(...job.camera.target);
+  if (job.camera.up) cam.up.set(...job.camera.up);
+  cam.updateProjectionMatrix();
+
+  const target = new THREE.WebGLRenderTarget(W, H, { type: THREE.HalfFloatType, samples: 4 });
+  const composer = new EffectComposer(renderer, target);
+  composer.addPass(new RenderPass(scene, cam));
+  const ao = new GTAOPass(scene, cam, W, H);
+  ao.updateGtaoMaterial({ radius: job.ao_radius ?? 0.35, distanceExponent: 1.4, thickness: 1.0, scale: 1.0, samples: 16 });
+  ao.updatePdMaterial({ lumaPhi: 10, depthPhi: 2, normalPhi: 3, radius: 6, rings: 2, samples: 16 });
+  ao.blendIntensity = job.ao ?? 0.85;
+  composer.addPass(ao);
+  composer.addPass(new OutputPass());
+  composer.render();
+  return renderer.domElement.toDataURL('image/png');
+};
+window.__ready = true;
+</script>
+</body>
+</html>

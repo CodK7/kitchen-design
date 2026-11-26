@@ -1,0 +1,210 @@
+{
+ "shell": {
+  "wall": "#E8DCC8",
+  "floor": "#CEC0A8",
+  "ceiling": "#ECE3D4",
+  "beam": "#E8DCC8"
+ },
+ "lights": [
+  {
+   "type": "rect",
+   "name": "light_undercab_window_wall_01",
+   "center": [
+    0.585,
+    0.265,
+    1.483
+   ],
+   "size": [
+    1.1099999999999999,
+    0.04999999999999999
+   ],
+   "facing": "down",
+   "color": "#FFD9A8",
+   "intensity": 1.0
+  },
+  {
+   "type": "rect",
+   "name": "light_undercab_window_wall_02",
+   "center": [
+    4.96,
+    0.265,
+    1.483
+   ],
+   "size": [
+    1.3399999999999999,
+    0.04999999999999999
+   ],
+   "facing": "down",
+   "color": "#FFD9A8",
+   "intensity": 1.0
+  },
+  {
+   "type": "rect",
+   "name": "light_pendant_table",
+   "center": [
+    5.71,
+    2.37,
+    1.445
+   ],
+   "size": [
+    1.0,
+    0.05999999999999961
+   ],
+   "facing": "down",
+   "color": "#FFD9A8",
+   "intensity": 1.0
+  },
+  {
+   "type": "rect",
+   "name": "light_pendant_table_diffuser",
+   "center": [
+    5.710000000000001,
+    2.37,
+    1.443
+   ],
+   "size": [
+    0.96,
+    0.04999999999999982
+   ],
+   "facing": "down",
+   "color": "#FFD9A8",
+   "intensity": 1.0
+  },
+  {
+   "type": "point",
+   "name": "light_pendant_island_01_lens",
+   "pos": [
+    3.0,
+    2.37,
+    1.645
+   ],
+   "color": "#FFD7A8",
+   "intensity": 0.8
+  },
+  {
+   "type": "point",
+   "name": "light_pendant_island_02_lens",
+   "pos": [
+    3.92,
+    2.37,
+    1.645
+   ],
+   "color": "#FFD7A8",
+   "intensity": 0.8
+  },
+  {
+   "type": "rect",
+   "name": "light_line_B4",
+   "center": [
+    5.01,
+    2.0749999999999997,
+    2.74
+   ],
+   "size": [
+    0.08000000000000007,
+    3.9499999999999997
+   ],
+   "facing": "down",
+   "color": "#FFD9A8",
+   "intensity": 1.0
+  },
+  {
+   "type": "rect",
+   "name": "light_cove_hall_tall",
+   "center": [
+    0.30000000000000004,
+    3.685,
+    2.367
+   ],
+   "size": [
+    0.5,
+    0.9699999999999998
+   ],
+   "facing": "up",
+   "color": "#FFD9A8",
+   "intensity": 1.0
+  },
+  {
+   "type": "rect",
+   "name": "light_cove_fridge",
+   "center": [
+    0.30000000000000004,
+    0.94,
+    2.367
+   ],
+   "size": [
+    0.5,
+    0.58
+   ],
+   "facing": "up",
+   "color": "#FFD9A8",
+   "intensity": 1.0
+  },
+  {
+   "type": "spot",
+   "name": "light_spot_window_run_01",
+   "pos": [
+    2.6,
+    0.85,
+    3.0900000000000003
+   ],
+   "color": "#FFE2BD",
+   "intensity": 1.0
+  },
+  {
+   "type": "spot",
+   "name": "light_spot_window_run_02",
+   "pos": [
+    3.46,
+    0.85,
+    3.0900000000000003
+   ],
+   "color": "#FFE2BD",
+   "intensity": 1.0
+  },
+  {
+   "type": "spot",
+   "name": "light_spot_window_run_03",
+   "pos": [
+    6.2,
+    0.85,
+    3.0900000000000003
+   ],
+   "color": "#FFE2BD",
+   "intensity": 1.0
+  },
+  {
+   "type": "spot",
+   "name": "light_spot_hall_run_01",
+   "pos": [
+    0.85,
+    1.55,
+    3.0900000000000003
+   ],
+   "color": "#FFE2BD",
+   "intensity": 1.0
+  },
+  {
+   "type": "spot",
+   "name": "light_spot_hall_run_02",
+   "pos": [
+    0.85,
+    2.15,
+    3.0900000000000003
+   ],
+   "color": "#FFE2BD",
+   "intensity": 1.0
+  },
+  {
+   "type": "spot",
+   "name": "light_spot_hall_run_03",
+   "pos": [
+    0.85,
+    2.75,
+    3.0900000000000003
+   ],
+   "color": "#FFE2BD",
+   "intensity": 1.0
+  }
+ ]
+}

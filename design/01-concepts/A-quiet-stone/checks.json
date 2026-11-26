@@ -1,0 +1,213 @@
+{
+ "concept": "A",
+ "name": "Quiet Stone",
+ "checks": [
+  {
+   "rule": "Sink centred on the water point (w 2.15 ± 0.05)",
+   "status": "PASS",
+   "measured": "w 2.150",
+   "note": ""
+  },
+  {
+   "rule": "Hob centred on the gas point (d 1.80 ASSUMED ± 0.05)",
+   "status": "PASS",
+   "measured": "d 1.800",
+   "note": "gas point d not in the files (A1)"
+  },
+  {
+   "rule": "Hood at least as wide as the hob",
+   "status": "PASS",
+   "measured": "hood 1.06 vs hob 0.90",
+   "note": ""
+  },
+  {
+   "rule": "Hood 0.65-0.75 above the hob",
+   "status": "PASS",
+   "measured": "0.71",
+   "note": ""
+  },
+  {
+   "rule": "Duct reaches the hole (centre z 2.50 on the wall)",
+   "status": "PASS",
+   "measured": "d 1.80, z 2.43-2.57",
+   "note": ""
+  },
+  {
+   "rule": "Nothing above 2.35 (hood and lights excepted)",
+   "status": "PASS",
+   "measured": "max 2.350",
+   "note": ""
+  },
+  {
+   "rule": "Hood/duct top below the lowest nearby beam (≤ 2.70 design limit)",
+   "status": "PASS",
+   "measured": "2.70",
+   "note": ""
+  },
+  {
+   "rule": "No object enters a beam (B4 at worst-case bottom 2.78)",
+   "status": "PASS",
+   "measured": "none",
+   "note": ""
+  },
+  {
+   "rule": "Everything inside the kitchen walls; nothing into the passage",
+   "status": "PASS",
+   "measured": "none",
+   "note": ""
+  },
+  {
+   "rule": "Door H opening and 1.29 m swing zone clear",
+   "status": "PASS",
+   "measured": "clear",
+   "note": ""
+  },
+  {
+   "rule": "Door 4 opening and 1.21 m swing zone clear",
+   "status": "PASS",
+   "measured": "clear",
+   "note": ""
+  },
+  {
+   "rule": "Door 4 → door H path: 0.90 m band clear",
+   "status": "PASS",
+   "measured": "clear",
+   "note": ""
+  },
+  {
+   "rule": "Nothing over the windows, hood or sink in the 1.50-2.35 band",
+   "status": "PASS",
+   "measured": "clear",
+   "note": ""
+  },
+  {
+   "rule": "Wall cupboards only on the window wall",
+   "status": "PASS",
+   "measured": "none used",
+   "note": ""
+  },
+  {
+   "rule": "Island free-standing (≥ 0.90 clear on every side)",
+   "status": "PASS",
+   "measured": "window 1.15, south 2.68, hall 1.39, west 1.73",
+   "note": ""
+  },
+  {
+   "rule": "Cooking aisle, hob side ≥ 1.05",
+   "status": "PASS",
+   "measured": "1.15",
+   "note": ""
+  },
+  {
+   "rule": "Cooking aisle, sink side ≥ 1.20 (dishwasher door opens into it)",
+   "status": "PASS",
+   "measured": "1.39",
+   "note": ""
+  },
+  {
+   "rule": "Stools 60 cm each",
+   "status": "PASS",
+   "measured": "4 stools, spacing 0.60",
+   "note": ""
+  },
+  {
+   "rule": "Knee overhang 0.30-0.40",
+   "status": "PASS",
+   "measured": "0.35",
+   "note": ""
+  },
+  {
+   "rule": "Stools outside the cooking aisles",
+   "status": "PASS",
+   "measured": "yes",
+   "note": ""
+  },
+  {
+   "rule": "Triangle legs 1.20-2.70 each",
+   "status": "PASS",
+   "measured": "sink-hob 1.96, hob-fridge 1.25, fridge-sink 1.21",
+   "note": ""
+  },
+  {
+   "rule": "Triangle total 4.0-7.9",
+   "status": "PASS",
+   "measured": "4.42",
+   "note": ""
+  },
+  {
+   "rule": "Door 4 → door H path does not cross the triangle",
+   "status": "PASS",
+   "measured": "path at w ≈ 4.9, triangle reaches w 2.15",
+   "note": ""
+  },
+  {
+   "rule": "Hob landing ≥ 0.40 both sides",
+   "status": "PASS",
+   "measured": "0.75 / 0.48 (+ worktop under the window)",
+   "note": ""
+  },
+  {
+   "rule": "Sink landing ≥ 0.60 one side and ≥ 0.45 the other",
+   "status": "PASS",
+   "measured": "0.53 / 0.67",
+   "note": ""
+  },
+  {
+   "rule": "Fridge landing ≥ 0.40",
+   "status": "PASS",
+   "measured": "corner worktop 0.75 on the handle side, bin top 0.46",
+   "note": ""
+  },
+  {
+   "rule": "Other walkways ≥ 0.90",
+   "status": "PASS",
+   "measured": "ok",
+   "note": ""
+  },
+  {
+   "rule": "Door H line of sight: hob hidden from the hall (eye 1.60)",
+   "status": "PASS",
+   "measured": "0 of 1927 sight lines entering through door H reach the hob; 0 reach a pot 18 cm above it",
+   "note": ""
+  },
+  {
+   "rule": "Door H line of sight: sink hidden from the hall (eye 1.60)",
+   "status": "PASS",
+   "measured": "0 of 1122 sight lines entering through door H reach the sink; 0 reach a pot 18 cm above it",
+   "note": ""
+  }
+ ],
+ "aisles": {
+  "window_side": 1.15,
+  "south_side": 2.68,
+  "hall_side": 1.39,
+  "west_side": 1.73
+ },
+ "triangle": {
+  "sink-hob": 1.96,
+  "hob-fridge": 1.247,
+  "fridge-sink": 1.21
+ },
+ "triangle_total": 4.417,
+ "storage_m3": 6.48,
+ "overhang": 0.35,
+ "hob_landing": [
+  0.75,
+  0.48
+ ],
+ "sink_landing": [
+  0.53,
+  0.67
+ ],
+ "los": {
+  "hob": {
+   "pairs_through_door": 1927,
+   "visible": 0
+  },
+  "sink": {
+   "pairs_through_door": 1122,
+   "visible": 0
+  }
+ },
+ "elements": 170
+}

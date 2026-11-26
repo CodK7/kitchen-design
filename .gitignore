@@ -1,0 +1,17 @@
+# Local environments and dependencies (rebuild them, see README)
+node_modules/
+.venv*/
+venv/
+__pycache__/
+*.pyc
+
+# Build logs and OS / editor junk
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Never commit logins or keys
+.env
+.env.*

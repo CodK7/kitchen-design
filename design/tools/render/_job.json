@@ -1,0 +1,478 @@
+{
+ "project_root": "C:\\Users\\Almoayad\\OneDrive\\Desktop\\Projects\\Kitchen design",
+ "jobs": [
+  {
+   "width": 1200,
+   "height": 750,
+   "shell_glb": "/site/base-shell.glb",
+   "glbs": [
+    "/site/design/tools/_build/kitchen-only.glb"
+   ],
+   "shell": {
+    "wall": "#EDE6DB",
+    "floor": "#D9C8AC",
+    "ceiling": "#F1ECE3",
+    "beam": "#EDE6DB"
+   },
+   "lights": [
+    {
+     "type": "rect",
+     "name": "light_hood_01",
+     "size": [
+      0.09999999999999987,
+      0.10000000000000003
+     ],
+     "facing": "down",
+     "color": "#FFD9A8",
+     "intensity": 1.0,
+     "pos": [
+      0.31999999999999984,
+      1.6070000000000002,
+      6.08
+     ]
+    },
+    {
+     "type": "rect",
+     "name": "light_hood_02",
+     "size": [
+      0.09999999999999987,
+      0.10000000000000003
+     ],
+     "facing": "down",
+     "color": "#FFD9A8",
+     "intensity": 1.0,
+     "pos": [
+      -0.08000000000000007,
+      1.6070000000000002,
+      6.08
+     ]
+    },
+    {
+     "type": "rect",
+     "name": "light_undercab_window_wall",
+     "size": [
+      1.7700000000000005,
+      0.03999999999999998
+     ],
+     "facing": "down",
+     "color": "#FFD9A8",
+     "intensity": 1.0,
+     "pos": [
+      -4.404999999999999,
+      1.5050000000000001,
+      6.09
+     ]
+    },
+    {
+     "type": "rect",
+     "name": "light_display_01_display",
+     "size": [
+      0.23999999999999932,
+      0.23000000000000004
+     ],
+     "facing": "down",
+     "color": "#FFD9A8",
+     "intensity": 1.0,
+     "pos": [
+      -3.6549999999999994,
+      2.3210000000000006,
+      6.205
+     ]
+    },
+    {
+     "type": "rect",
+     "name": "light_display_04_display",
+     "size": [
+      0.23999999999999932,
+      0.23000000000000004
+     ],
+     "facing": "down",
+     "color": "#FFD9A8",
+     "intensity": 1.0,
+     "pos": [
+      -5.154999999999999,
+      2.3210000000000006,
+      6.205
+     ]
+    },
+    {
+     "type": "rect",
+     "name": "light_cove_hall_tall",
+     "size": [
+      0.5,
+      0.9699999999999998
+     ],
+     "facing": "up",
+     "color": "#FFD9A8",
+     "intensity": 1.0,
+     "pos": [
+      1.6199999999999999,
+      2.367,
+      2.685
+     ]
+    },
+    {
+     "type": "rect",
+     "name": "light_cove_end_tall",
+     "size": [
+      0.5000000000000009,
+      0.58
+     ],
+     "facing": "up",
+     "color": "#FFD9A8",
+     "intensity": 1.0,
+     "pos": [
+      -5.029999999999999,
+      2.367,
+      5.45
+     ]
+    },
+    {
+     "type": "rect",
+     "name": "light_cove_fridge_bridge",
+     "size": [
+      0.5900000000000007,
+      1.5900000000000003
+     ],
+     "facing": "up",
+     "color": "#FFD9A8",
+     "intensity": 1.0,
+     "pos": [
+      -4.984999999999999,
+      2.367,
+      3.175
+     ]
+    },
+    {
+     "type": "rect",
+     "name": "light_plinth_island",
+     "size": [
+      2.96,
+      0.010000000000000009
+     ],
+     "facing": "down",
+     "color": "#FFD9A8",
+     "intensity": 1.0,
+     "pos": [
+      -1.5400000000000005,
+      0.06899999999999999,
+      4.515000000000001
+     ]
+    },
+    {
+     "type": "point",
+     "name": "light_pendant_island_01",
+     "color": "#FFD7A8",
+     "intensity": 1.0,
+     "pos": [
+      -0.6400000000000001,
+      1.83,
+      4.05
+     ]
+    },
+    {
+     "type": "point",
+     "name": "light_pendant_island_02",
+     "color": "#FFD7A8",
+     "intensity": 1.0,
+     "pos": [
+      -1.54,
+      1.83,
+      4.05
+     ]
+    },
+    {
+     "type": "point",
+     "name": "light_pendant_island_03",
+     "color": "#FFD7A8",
+     "intensity": 1.0,
+     "pos": [
+      -2.4400000000000004,
+      1.83,
+      4.05
+     ]
+    },
+    {
+     "type": "rect",
+     "name": "light_line_B4",
+     "size": [
+      0.08000000000000007,
+      3.9499999999999997
+     ],
+     "facing": "down",
+     "color": "#FFD9A8",
+     "intensity": 1.0,
+     "pos": [
+      -3.09,
+      2.74,
+      4.295
+     ]
+    },
+    {
+     "type": "spot",
+     "name": "light_spot_window_run_01",
+     "color": "#FFE2BD",
+     "intensity": 1.0,
+     "pos": [
+      1.3699999999999999,
+      3.0900000000000003,
+      5.57
+     ]
+    },
+    {
+     "type": "spot",
+     "name": "light_spot_window_run_02",
+     "color": "#FFE2BD",
+     "intensity": 1.0,
+     "pos": [
+      0.6199999999999999,
+      3.0900000000000003,
+      5.57
+     ]
+    },
+    {
+     "type": "spot",
+     "name": "light_spot_window_run_03",
+     "color": "#FFE2BD",
+     "intensity": 1.0,
+     "pos": [
+      -0.3799999999999999,
+      3.0900000000000003,
+      5.57
+     ]
+    },
+    {
+     "type": "spot",
+     "name": "light_spot_window_run_04",
+     "color": "#FFE2BD",
+     "intensity": 1.0,
+     "pos": [
+      -1.1800000000000002,
+      3.0900000000000003,
+      5.57
+     ]
+    },
+    {
+     "type": "spot",
+     "name": "light_spot_window_run_05",
+     "color": "#FFE2BD",
+     "intensity": 1.0,
+     "pos": [
+      -1.9,
+      3.0900000000000003,
+      5.57
+     ]
+    },
+    {
+     "type": "spot",
+     "name": "light_spot_window_run_06",
+     "color": "#FFE2BD",
+     "intensity": 1.0,
+     "pos": [
+      -2.58,
+      3.0900000000000003,
+      5.57
+     ]
+    },
+    {
+     "type": "spot",
+     "name": "light_spot_window_run_07",
+     "color": "#FFE2BD",
+     "intensity": 1.0,
+     "pos": [
+      -3.83,
+      3.0900000000000003,
+      5.57
+     ]
+    },
+    {
+     "type": "spot",
+     "name": "light_spot_window_run_08",
+     "color": "#FFE2BD",
+     "intensity": 1.0,
+     "pos": [
+      -4.53,
+      3.0900000000000003,
+      5.57
+     ]
+    },
+    {
+     "type": "spot",
+     "name": "light_spot_hall_run_01",
+     "color": "#FFE2BD",
+     "intensity": 1.0,
+     "pos": [
+      1.0699999999999998,
+      3.0900000000000003,
+      5.42
+     ]
+    },
+    {
+     "type": "spot",
+     "name": "light_spot_hall_run_02",
+     "color": "#FFE2BD",
+     "intensity": 1.0,
+     "pos": [
+      1.0699999999999998,
+      3.0900000000000003,
+      4.82
+     ]
+    },
+    {
+     "type": "spot",
+     "name": "light_spot_hall_run_03",
+     "color": "#FFE2BD",
+     "intensity": 1.0,
+     "pos": [
+      1.0699999999999998,
+      3.0900000000000003,
+      4.220000000000001
+     ]
+    },
+    {
+     "type": "spot",
+     "name": "light_spot_hall_run_04",
+     "color": "#FFE2BD",
+     "intensity": 1.0,
+     "pos": [
+      1.0699999999999998,
+      3.0900000000000003,
+      3.62
+     ]
+    },
+    {
+     "type": "spot",
+     "name": "light_spot_end_wall_01",
+     "color": "#FFE2BD",
+     "intensity": 1.0,
+     "pos": [
+      -4.33,
+      3.0900000000000003,
+      4.62
+     ]
+    },
+    {
+     "type": "spot",
+     "name": "light_spot_end_wall_02",
+     "color": "#FFE2BD",
+     "intensity": 1.0,
+     "pos": [
+      -4.03,
+      3.0900000000000003,
+      2.8200000000000003
+     ]
+    },
+    {
+     "type": "spot",
+     "name": "light_spot_passage_01",
+     "color": "#FFE2BD",
+     "intensity": 1.0,
+     "pos": [
+      0.3699999999999999,
+      3.0900000000000003,
+      1.4699999999999998
+     ]
+    },
+    {
+     "type": "spot",
+     "name": "light_spot_passage_02",
+     "color": "#FFE2BD",
+     "intensity": 1.0,
+     "pos": [
+      -0.98,
+      3.0900000000000003,
+      1.4699999999999998
+     ]
+    },
+    {
+     "type": "spot",
+     "name": "light_spot_passage_03",
+     "color": "#FFE2BD",
+     "intensity": 1.0,
+     "pos": [
+      -2.2800000000000002,
+      3.0900000000000003,
+      1.4699999999999998
+     ]
+    }
+   ],
+   "windows": [
+    {
+     "center": [
+      -1.54,
+      1.85,
+      6.47
+     ],
+     "look": [
+      -1.54,
+      1.85,
+      3.37
+     ],
+     "width": 1.5,
+     "height": 1.7000000000000002
+    },
+    {
+     "center": [
+      -4.404999999999999,
+      1.25,
+      6.47
+     ],
+     "look": [
+      -4.404999999999999,
+      1.25,
+      3.37
+     ],
+     "width": 1.2000000000000002,
+     "height": 0.5
+    }
+   ],
+   "mode": "interior",
+   "cut": 2.45,
+   "camera": {
+    "pos": [
+     0.5999999999999999,
+     1.6,
+     1.0700000000000003
+    ],
+    "target": [
+     -3.1799999999999997,
+     1.0,
+     5.42
+    ],
+    "fov": 56
+   },
+   "ceiling": {
+    "x0": -8.5,
+    "x1": 8.5,
+    "z0": -7.0,
+    "z1": 8.0,
+    "y": 3.2
+   },
+   "key": {
+    "color": "#eef2f5",
+    "intensity": 1.4,
+    "pos": [
+     -1.54,
+     6.5,
+     11.870000000000001
+    ],
+    "target": [
+     -1.54,
+     0.0,
+     3.87
+    ]
+   },
+   "exposure": 0.86,
+   "env": 0.45,
+   "hemi": 0.25,
+   "window_nits": 3.0,
+   "pendant_cd": 3.5,
+   "spot_cd": 6.0,
+   "strip_nits": 7.0,
+   "emissive": 1.6,
+   "ao": 0.9,
+   "ao_radius": 0.35,
+   "out": "C:\\Users\\Almoayad\\OneDrive\\Desktop\\Projects\\Kitchen design\\design\\tools\\_build\\test-hero.png"
+  }
+ ]
+}

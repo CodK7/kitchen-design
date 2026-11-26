@@ -1,0 +1,31 @@
+{
+ "file": "kitchen-design.usdz",
+ "size_kb": 5518,
+ "root_layer": "kitchen-design.usda",
+ "files": 7,
+ "stored_uncompressed": true,
+ "aligned_64": true,
+ "shell_sha256_original": "f874a2eeb0b8eee12945ef959c57e1dd063a61e4f563d9703999f52394c580ad",
+ "shell_sha256_in_package": "f874a2eeb0b8eee12945ef959c57e1dd063a61e4f563d9703999f52394c580ad",
+ "shell_byte_identical": true,
+ "shell_points_identical": true,
+ "default_prim": "/NorthLantern",
+ "up_axis": "Y",
+ "meters_per_unit": 1.0,
+ "shell_meshes": 11,
+ "kitchen_meshes": 425,
+ "kitchen_bbox_min": [
+  -5.34,
+  -0.001,
+  0.82
+ ],
+ "kitchen_bbox_max": [
+  1.92,
+  3.2,
+  6.49
+ ],
+ "validators_run": 30,
+ "validation_errors": [],
+ "validation_warnings": [],
+ "validation_warning_count": 0
+}

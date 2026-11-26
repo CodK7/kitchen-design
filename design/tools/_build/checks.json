@@ -1,0 +1,351 @@
+{
+ "file": "C:\\Users\\Almoayad\\OneDrive\\Desktop\\Projects\\Kitchen design\\design\\kitchen-design.glb",
+ "checks": [
+  {
+   "group": "Shell",
+   "rule": "Shell geometry identical to base-shell.glb (byte compare of every shell mesh)",
+   "status": "PASS",
+   "measured": "11 shell meshes compared",
+   "note": ""
+  },
+  {
+   "group": "Rule 1",
+   "rule": "Sink centred on the water point (w 2.15 ± 0.05)",
+   "status": "PASS",
+   "measured": "sink centre w 2.150",
+   "note": ""
+  },
+  {
+   "group": "Rule 1",
+   "rule": "Hob centred on the gas point (d 1.80 ASSUMED, ± 0.05)",
+   "status": "PASS",
+   "measured": "hob centre d 1.800",
+   "note": "gas point position along the wall is assumption A1"
+  },
+  {
+   "group": "Rule 1",
+   "rule": "Hood centred on the gas point (± 0.05)",
+   "status": "PASS",
+   "measured": "hood centre d 1.800",
+   "note": ""
+  },
+  {
+   "group": "Brief 1",
+   "rule": "Hood at least as wide as the hob",
+   "status": "PASS",
+   "measured": "hood 1.06 vs hob 0.90",
+   "note": ""
+  },
+  {
+   "group": "Brief 1",
+   "rule": "Hood 0.65-0.75 above the hob",
+   "status": "PASS",
+   "measured": "0.71 m",
+   "note": ""
+  },
+  {
+   "group": "Rule 1",
+   "rule": "Duct reaches the duct hole (wall face, centre z 2.50, on the gas axis)",
+   "status": "PASS",
+   "measured": "duct d 1.80, w 0.000, z 2.43-2.57; Ø 0.14 duct for an 11-14 cm hole (A2)",
+   "note": ""
+  },
+  {
+   "group": "Rule 5",
+   "rule": "Nothing above the 2.35 line (hood/duct and lights excepted)",
+   "status": "PASS",
+   "measured": "highest object tall_end_wall_fridge_bridge at 2.350",
+   "note": "wall tiles behind the hood run to the 2.70 window-head line (a finish, not an object)"
+  },
+  {
+   "group": "Brief 2",
+   "rule": "Tall unit, fridge surround and top bridge stop at 2.35",
+   "status": "PASS",
+   "measured": "2.350",
+   "note": ""
+  },
+  {
+   "group": "Rule 7",
+   "rule": "Hood/duct top below the lowest nearby beam",
+   "status": "PASS",
+   "measured": "2.70 (B4 worst-case bottom 2.78)",
+   "note": ""
+  },
+  {
+   "group": "Rule 7",
+   "rule": "Lights stay below the beams (B4 light line under its worst-case bottom 2.78)",
+   "status": "PASS",
+   "measured": "B4 line top 2.775; ceiling fixtures to 3.20 on the slab, none on a beam",
+   "note": ""
+  },
+  {
+   "group": "Rule 7",
+   "rule": "No object enters a beam (B4 at 2.78, B2, B6)",
+   "status": "PASS",
+   "measured": "none",
+   "note": ""
+  },
+  {
+   "group": "Rule 7",
+   "rule": "No light fitted on or into a beam",
+   "status": "PASS",
+   "measured": "none",
+   "note": ""
+  },
+  {
+   "group": "Walls",
+   "rule": "No object cuts into a wall (duct into its hole excepted)",
+   "status": "PASS",
+   "measured": "none",
+   "note": ""
+  },
+  {
+   "group": "Walls",
+   "rule": "Window openings clear (herb pots on the sill excepted)",
+   "status": "PASS",
+   "measured": "clear",
+   "note": ""
+  },
+  {
+   "group": "Rule 6",
+   "rule": "Nothing over the big window, the hood or the sink in the 1.50-2.35 band",
+   "status": "PASS",
+   "measured": "clear",
+   "note": "R6 reading (Brief 2): 'the window' = the big window"
+  },
+  {
+   "group": "Rule 6",
+   "rule": "Wall cupboards only on the window wall, inside 1.50-2.35",
+   "status": "PASS",
+   "measured": "run d 5.390-7.260, bottom 1.510, top 2.350, depth 0.35",
+   "note": ""
+  },
+  {
+   "group": "Rule 6",
+   "rule": "Wall cupboards over the slot window (owner's wish, Brief 2)",
+   "status": "NOTE",
+   "measured": "slot window d 5.725-6.925 under the run; doors span the window exactly",
+   "note": "allowed by the R6 reading recorded in 02-owner-updates/update-audit.md"
+  },
+  {
+   "group": "Rule 3",
+   "rule": "Island free-standing, clear on all four sides (≥ 0.90)",
+   "status": "PASS",
+   "measured": "hob side 1.15, hall side 1.20, fridge side 1.39, seat side 2.68",
+   "note": ""
+  },
+  {
+   "group": "Brief 1",
+   "rule": "Cooking aisle, hob side 1.05-1.20",
+   "status": "PASS",
+   "measured": "1.15",
+   "note": ""
+  },
+  {
+   "group": "Brief 1",
+   "rule": "Aisle where the dishwasher opens ≥ 1.20",
+   "status": "PASS",
+   "measured": "1.20",
+   "note": ""
+  },
+  {
+   "group": "Brief 2",
+   "rule": "Aisle between island and fridges ≥ 1.20 (fridge doors open into it)",
+   "status": "PASS",
+   "measured": "1.39 to the F1/F2 door fronts",
+   "note": ""
+  },
+  {
+   "group": "Brief 1",
+   "rule": "Seat side to the lobby wall / passage ≥ 0.90",
+   "status": "PASS",
+   "measured": "2.68 from the overhang edge",
+   "note": ""
+  },
+  {
+   "group": "Brief 1",
+   "rule": "Stools 60 cm each",
+   "status": "PASS",
+   "measured": "5 stools, spacing 0.60",
+   "note": ""
+  },
+  {
+   "group": "Brief 1",
+   "rule": "Knee overhang 0.30-0.40",
+   "status": "PASS",
+   "measured": "0.35",
+   "note": ""
+  },
+  {
+   "group": "Brief 1",
+   "rule": "Stools outside the cooking aisles",
+   "status": "PASS",
+   "measured": "yes",
+   "note": ""
+  },
+  {
+   "group": "Rule 2",
+   "rule": "Door H opening and its 1.29 m swing zone clear",
+   "status": "PASS",
+   "measured": "clear",
+   "note": ""
+  },
+  {
+   "group": "Rule 2",
+   "rule": "Door 4 opening and its 1.21 m swing zone clear",
+   "status": "PASS",
+   "measured": "clear",
+   "note": ""
+  },
+  {
+   "group": "Brief 1",
+   "rule": "Door 4 → door H path: 0.90 m band clear",
+   "status": "PASS",
+   "measured": "clear",
+   "note": ""
+  },
+  {
+   "group": "Rule 8",
+   "rule": "Everything inside the kitchen walls; nothing projects into the passage",
+   "status": "PASS",
+   "measured": "none",
+   "note": ""
+  },
+  {
+   "group": "Brief 1",
+   "rule": "Work triangle legs 1.20-2.70 each (daily fridge = under-counter, owner's answer C1-a)",
+   "status": "PASS",
+   "measured": "sink-hob 1.96, hob-fridge 1.25, fridge-sink 1.21",
+   "note": ""
+  },
+  {
+   "group": "Brief 1",
+   "rule": "Work triangle total 4.0-7.9",
+   "status": "PASS",
+   "measured": "4.42",
+   "note": ""
+  },
+  {
+   "group": "Brief 1",
+   "rule": "Traffic path door 4 → door H does not cross the triangle",
+   "status": "PASS",
+   "measured": "triangle reaches w 2.15; path at w ≈ 4.9",
+   "note": ""
+  },
+  {
+   "group": "Brief 2",
+   "rule": "Far-end fridges (bulk store) to sink / hob",
+   "status": "NOTE",
+   "measured": "F1 to hob 5.17, to sink 5.92",
+   "note": "outside the triangle by the owner's choice C1-a"
+  },
+  {
+   "group": "Brief 1",
+   "rule": "Hob landing ≥ 0.40 both sides",
+   "status": "PASS",
+   "measured": "0.73 / 0.46 (worktop runs on under the window)",
+   "note": ""
+  },
+  {
+   "group": "Brief 1",
+   "rule": "Sink landing ≥ 0.60 one side and ≥ 0.45 the other",
+   "status": "PASS",
+   "measured": "1.15 / 0.67",
+   "note": ""
+  },
+  {
+   "group": "Brief 1",
+   "rule": "Fridge landing ≥ 0.40 (handle side)",
+   "status": "PASS",
+   "measured": "F1: 1.15 end-wall worktop on its handle side; under-counter fridge: worktop over it; oven: 0.67 beside the tall column",
+   "note": ""
+  },
+  {
+   "group": "Brief 1",
+   "rule": "Dishwasher next to the sink",
+   "status": "PASS",
+   "measured": "units share an edge",
+   "note": ""
+  },
+  {
+   "group": "Brief 1",
+   "rule": "Bin beside the sink",
+   "status": "PASS",
+   "measured": "units share an edge",
+   "note": ""
+  },
+  {
+   "group": "Brief 1 / 2",
+   "rule": "Appliance and tall-unit doors open to 90° without clashing",
+   "status": "PASS",
+   "measured": "no clashes: dishwasher (drop-down), oven (drop-down), under-counter fridge, end-wall tall unit, F1 door, F2 door",
+   "note": ""
+  },
+  {
+   "group": "Brief 2",
+   "rule": "F1 door opens past 90° (surround behind the door's rear face)",
+   "status": "PASS",
+   "measured": "door rear face d 6.550, surround front d 6.550",
+   "note": ""
+  },
+  {
+   "group": "Brief 2",
+   "rule": "F1 ventilation: rear ≥ 0.05, sides ≥ 0.03, top ≥ 0.10 (manufacturer's figures win)",
+   "status": "PASS",
+   "measured": "rear 0.050, side 0.030, top 0.20",
+   "note": "fridge sizes ASSUMED until the models are known"
+  },
+  {
+   "group": "Brief 2",
+   "rule": "F2 door opens past 90° (surround behind the door's rear face)",
+   "status": "PASS",
+   "measured": "door rear face d 6.520, surround front d 6.550",
+   "note": ""
+  },
+  {
+   "group": "Brief 2",
+   "rule": "F2 ventilation: rear ≥ 0.05, sides ≥ 0.03, top ≥ 0.10 (manufacturer's figures win)",
+   "status": "PASS",
+   "measured": "rear 0.050, side 0.030, top 0.10",
+   "note": "fridge sizes ASSUMED until the models are known"
+  },
+  {
+   "group": "Brief 2",
+   "rule": "Fridge door swings stay inside the kitchen and clear of the island",
+   "status": "PASS",
+   "measured": "F1 swing to d 5.79, F2 to d 5.71; island end d 5.10",
+   "note": ""
+  },
+  {
+   "group": "Brief 2",
+   "rule": "F2 at 135° (crisper drawers out)",
+   "status": "NOTE",
+   "measured": "F1 and F2 cannot both stand at 135° at once; F2 needs ≈ 10 cm hinge-side gap for 135° on many models (5 cm drawn): check the manual",
+   "note": ""
+  },
+  {
+   "group": "Rule 4",
+   "rule": "No small room inside the kitchen; not surrounded on all sides",
+   "status": "PASS",
+   "measured": "three walls fitted, the seat side and both door sides open; no enclosed pantry or walk-in",
+   "note": "fitted walls ≈ 3 of 4"
+  },
+  {
+   "group": "Rule 2",
+   "rule": "Door H screen: hob hidden from guests in the hall (eye 1.60)",
+   "status": "PASS",
+   "measured": "0 of 1927 sight lines entering through door H reach the hob; 0 reach a pot 18 cm above it",
+   "note": ""
+  },
+  {
+   "group": "Rule 2",
+   "rule": "Door H screen: sink hidden from guests in the hall (eye 1.60)",
+   "status": "PASS",
+   "measured": "0 of 1122 sight lines entering through door H reach the sink; 0 reach a pot 18 cm above it",
+   "note": ""
+  }
+ ],
+ "passed": 46,
+ "failed": 0,
+ "notes": 3
+}

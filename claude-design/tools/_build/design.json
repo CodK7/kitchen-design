@@ -1,0 +1,1060 @@
+{
+ "gas_d": 1.8,
+ "sink_w": 2.15,
+ "axis": 3.46,
+ "island_top": [
+  1.84,
+  1.82,
+  5.08,
+  3.02
+ ],
+ "island_r": 0.2,
+ "island_slab": [
+  0.85,
+  0.91
+ ],
+ "island_body": {
+  "d0": 1.93,
+  "d1": 4.99,
+  "w0": 1.88,
+  "w1": 2.64
+ },
+ "stools_d": [
+  2.22,
+  2.84,
+  3.46,
+  4.08,
+  4.7
+ ],
+ "stool_w": 3.17,
+ "pendants_d": [
+  2.56,
+  3.46,
+  4.36
+ ],
+ "F1": {
+  "w0": 2.42,
+  "w1": 3.12,
+  "d0": 6.49,
+  "d1": 7.21,
+  "h": 1.75,
+  "door_t": 0.07,
+  "freezer": 0.45
+ },
+ "F2": {
+  "w0": 3.2,
+  "w1": 3.95,
+  "d0": 6.46,
+  "d1": 7.21,
+  "h": 1.85,
+  "door_t": 0.07,
+  "freezer": 0.47
+ },
+ "housing_front": 6.56,
+ "hob": {
+  "d0": 1.425,
+  "d1": 2.175,
+  "w0": 0.06,
+  "w1": 0.57
+ },
+ "hood": {
+  "d0": 1.3,
+  "d1": 2.3,
+  "z0": 1.61,
+  "top": 2.7
+ },
+ "sink_bowl": {
+  "d0": 0.09,
+  "d1": 0.51,
+  "w0": 1.7799999999999998,
+  "w1": 2.52,
+  "z_bottom": 0.7
+ },
+ "tall_unit": {
+  "d0": 6.94,
+  "d1": 7.26,
+  "w0": 0.0,
+  "w1": 0.99,
+  "front_w": 0.67,
+  "open_deg": 125,
+  "poly": [
+   [
+    6.94,
+    0.0
+   ],
+   [
+    7.26,
+    0.0
+   ],
+   [
+    7.26,
+    0.99
+   ],
+   [
+    6.94,
+    0.67
+   ]
+  ],
+  "hinge": [
+   6.94,
+   0.67
+  ],
+  "door": 0.453
+ },
+ "end_w0": 1.25,
+ "heater_unit": {
+  "w0": 3.0,
+  "w1": 3.6,
+  "d0": 0.0,
+  "d1": 0.6
+ },
+ "bench": {
+  "d0": 1.9,
+  "d1": 3.5,
+  "w0": 5.0,
+  "w1": 5.55,
+  "plinth": 0.06,
+  "carc": 0.36,
+  "top": 0.39,
+  "seat": 0.47
+ },
+ "shelf": {
+  "depth": 0.24,
+  "t": 0.03,
+  "tops": [
+   1.64,
+   1.95,
+   2.26
+  ],
+  "right": [
+   2.33,
+   2.68
+  ]
+ },
+ "coffee": {
+  "d0": 6.93,
+  "d1": 7.2,
+  "w0": 1.6,
+  "w1": 1.86
+ },
+ "light_line": {
+  "d0": 5.12,
+  "d1": 5.17,
+  "w0": 0.3,
+  "w1": 3.95,
+  "z0": 2.71,
+  "z1": 2.75
+ },
+ "downlights": [
+  [
+   1.0,
+   1.25
+  ],
+  [
+   2.4,
+   1.2
+  ],
+  [
+   4.5,
+   1.2
+  ],
+  [
+   0.75,
+   2.15
+  ],
+  [
+   1.05,
+   3.2
+  ],
+  [
+   5.8,
+   1.2
+  ],
+  [
+   5.85,
+   2.75
+  ],
+  [
+   6.2,
+   3.55
+  ],
+  [
+   1.4,
+   4.9
+  ],
+  [
+   2.9,
+   4.9
+  ],
+  [
+   4.4,
+   4.9
+  ]
+ ],
+ "painting": {
+  "d0": 2.14,
+  "d1": 3.2600000000000002,
+  "z0": 1.22,
+  "z1": 1.78
+ },
+ "modules": [
+  {
+   "id": "base_window_wall_01",
+   "wall": "window wall",
+   "kind": "blind",
+   "width": 0.6,
+   "height": 0.87,
+   "depth": 0.6,
+   "a0": 0.0,
+   "a1": 0.6,
+   "front": "none",
+   "contents": "blind corner (closed)"
+  },
+  {
+   "id": "base_window_wall_02",
+   "wall": "window wall",
+   "kind": "lemans",
+   "width": 0.45,
+   "height": 0.87,
+   "depth": 0.6,
+   "a0": 0.6,
+   "a1": 1.05,
+   "front": "taupe_matt",
+   "contents": "LeMans corner pull-out"
+  },
+  {
+   "id": "base_window_wall_03",
+   "wall": "window wall",
+   "kind": "door",
+   "width": 0.3,
+   "height": 0.87,
+   "depth": 0.6,
+   "a0": 1.05,
+   "a1": 1.35,
+   "front": "taupe_matt",
+   "contents": "shelves"
+  },
+  {
+   "id": "base_window_wall_04",
+   "wall": "window wall",
+   "kind": "oven",
+   "width": 0.9,
+   "height": 0.87,
+   "depth": 0.6,
+   "a0": 1.35,
+   "a1": 2.25,
+   "front": "taupe_matt",
+   "contents": "built-under oven 60 (A1-keyed) + bottom drawer"
+  },
+  {
+   "id": "base_window_wall_05",
+   "wall": "window wall",
+   "kind": "drawers3",
+   "width": 0.45,
+   "height": 0.87,
+   "depth": 0.6,
+   "a0": 2.25,
+   "a1": 2.7,
+   "front": "taupe_matt",
+   "contents": "cutlery / utensils, pans, lids"
+  },
+  {
+   "id": "base_window_wall_06",
+   "wall": "window wall",
+   "kind": "drawers2",
+   "width": 0.5,
+   "height": 0.87,
+   "depth": 0.6,
+   "a0": 2.71,
+   "a1": 3.21,
+   "front": "taupe_matt",
+   "contents": "deep drawers: plates, bowls"
+  },
+  {
+   "id": "base_window_wall_07",
+   "wall": "window wall",
+   "kind": "drawers2",
+   "width": 0.5,
+   "height": 0.87,
+   "depth": 0.6,
+   "a0": 3.21,
+   "a1": 3.71,
+   "front": "taupe_matt",
+   "contents": "deep drawers: plates, bowls"
+  },
+  {
+   "id": "base_window_wall_08",
+   "wall": "window wall",
+   "kind": "drawers2",
+   "width": 0.5,
+   "height": 0.87,
+   "depth": 0.6,
+   "a0": 3.71,
+   "a1": 4.21,
+   "front": "taupe_matt",
+   "contents": "deep drawers: plates, bowls"
+  },
+  {
+   "id": "base_window_wall_09",
+   "wall": "window wall",
+   "kind": "drawers3",
+   "width": 0.9,
+   "height": 0.87,
+   "depth": 0.6,
+   "a0": 4.21,
+   "a1": 5.11,
+   "front": "taupe_matt",
+   "contents": "cutlery / utensils, pans, lids"
+  },
+  {
+   "id": "base_window_wall_10",
+   "wall": "window wall",
+   "kind": "drawers3",
+   "width": 0.6,
+   "height": 0.87,
+   "depth": 0.6,
+   "a0": 5.125,
+   "a1": 5.725,
+   "front": "taupe_matt",
+   "contents": "cutlery / utensils, pans, lids"
+  },
+  {
+   "id": "base_window_wall_11",
+   "wall": "window wall",
+   "kind": "door",
+   "width": 0.6,
+   "height": 0.87,
+   "depth": 0.6,
+   "a0": 5.725,
+   "a1": 6.325,
+   "front": "taupe_matt",
+   "contents": "shelves"
+  },
+  {
+   "id": "base_window_wall_12",
+   "wall": "window wall",
+   "kind": "door",
+   "width": 0.3,
+   "height": 0.87,
+   "depth": 0.6,
+   "a0": 6.325,
+   "a1": 6.625,
+   "front": "taupe_matt",
+   "contents": "shelves"
+  },
+  {
+   "id": "base_window_wall_13",
+   "wall": "window wall",
+   "kind": "open",
+   "width": 0.3,
+   "height": 0.87,
+   "depth": 0.6,
+   "a0": 6.625,
+   "a1": 6.925,
+   "front": "none",
+   "contents": "open niche: cookbooks, baskets"
+  },
+  {
+   "id": "base_hall_wall_01",
+   "wall": "hall wall",
+   "kind": "open",
+   "width": 0.45,
+   "height": 0.87,
+   "depth": 0.6,
+   "a0": 0.65,
+   "a1": 1.1,
+   "front": "none",
+   "contents": "open niche: cookbooks, baskets"
+  },
+  {
+   "id": "base_hall_wall_02",
+   "wall": "hall wall",
+   "kind": "dw",
+   "width": 0.6,
+   "height": 0.87,
+   "depth": 0.6,
+   "a0": 1.1,
+   "a1": 1.7,
+   "front": "taupe_matt",
+   "contents": "integrated dishwasher 60"
+  },
+  {
+   "id": "base_hall_wall_03",
+   "wall": "hall wall",
+   "kind": "sink",
+   "width": 0.9,
+   "height": 0.87,
+   "depth": 0.6,
+   "a0": 1.7,
+   "a1": 2.6,
+   "front": "taupe_matt",
+   "contents": "sink base: 2 doors, waste-free plumbing"
+  },
+  {
+   "id": "base_hall_wall_04",
+   "wall": "hall wall",
+   "kind": "bin",
+   "width": 0.4,
+   "height": 0.87,
+   "depth": 0.6,
+   "a0": 2.6,
+   "a1": 3.0,
+   "front": "taupe_matt",
+   "contents": "pull-out bins: 3 sorting bins"
+  },
+  {
+   "id": "base_end_wall_01",
+   "wall": "end wall",
+   "kind": "mwdrawer",
+   "width": 0.6,
+   "height": 0.87,
+   "depth": 0.6,
+   "a0": 1.25,
+   "a1": 1.85,
+   "front": "taupe_matt",
+   "contents": "microwave drawer 60 (top, 0.47-0.87) + pan drawer"
+  },
+  {
+   "id": "base_end_wall_02",
+   "wall": "end wall",
+   "kind": "drawers3",
+   "width": 0.45,
+   "height": 0.87,
+   "depth": 0.6,
+   "a0": 1.85,
+   "a1": 2.3,
+   "front": "taupe_matt",
+   "contents": "cutlery / utensils, pans, lids"
+  },
+  {
+   "id": "wallcab_window_wall_01",
+   "wall": "window wall (left of the hood)",
+   "kind": "wall solid",
+   "width": 0.9,
+   "height": 0.84,
+   "depth": 0.35,
+   "a0": 0.35,
+   "a1": 1.25,
+   "front": "cream_gloss",
+   "contents": "spices, oils, baking (beside the hob) (Blum Aventos lift-up)"
+  },
+  {
+   "id": "wallcab_window_wall_02",
+   "wall": "window wall (after the big window)",
+   "kind": "wall solid",
+   "width": 0.9,
+   "height": 0.84,
+   "depth": 0.35,
+   "a0": 4.225,
+   "a1": 5.125,
+   "front": "cream_gloss",
+   "contents": "glasses, cups (Blum Aventos lift-up)"
+  },
+  {
+   "id": "wallcab_window_wall_03",
+   "wall": "window wall (over slot window)",
+   "kind": "wall glass",
+   "width": 0.6,
+   "height": 0.84,
+   "depth": 0.35,
+   "a0": 5.125,
+   "a1": 5.725,
+   "front": "cream_gloss + glass",
+   "contents": "lit display: glasses, ceramics"
+  },
+  {
+   "id": "wallcab_window_wall_04",
+   "wall": "window wall (over slot window)",
+   "kind": "wall solid",
+   "width": 0.6,
+   "height": 0.84,
+   "depth": 0.35,
+   "a0": 5.725,
+   "a1": 6.325,
+   "front": "cream_gloss",
+   "contents": "plates, bowls (Blum Aventos lift-up)"
+  },
+  {
+   "id": "wallcab_window_wall_05",
+   "wall": "window wall (over slot window)",
+   "kind": "wall solid",
+   "width": 0.6,
+   "height": 0.84,
+   "depth": 0.35,
+   "a0": 6.325,
+   "a1": 6.925,
+   "front": "cream_gloss",
+   "contents": "plates, mugs (Blum Aventos lift-up)"
+  },
+  {
+   "id": "wallcab_hall_wall_01",
+   "wall": "hall wall (over the sink run)",
+   "kind": "wall blind corner",
+   "width": 0.8,
+   "height": 0.84,
+   "depth": 0.35,
+   "a0": 0.0,
+   "a1": 0.8,
+   "front": "cream_gloss",
+   "contents": "corner: rarely used (front 450 at w 0.35-0.80) (Blum Aventos lift-up)"
+  },
+  {
+   "id": "wallcab_hall_wall_02",
+   "wall": "hall wall (over the sink run)",
+   "kind": "wall solid",
+   "width": 0.9,
+   "height": 0.84,
+   "depth": 0.35,
+   "a0": 0.8,
+   "a1": 1.7,
+   "front": "cream_gloss",
+   "contents": "glasses, mugs (Blum Aventos lift-up)"
+  },
+  {
+   "id": "wallcab_hall_wall_03",
+   "wall": "hall wall (over the sink run)",
+   "kind": "wall solid",
+   "width": 0.9,
+   "height": 0.84,
+   "depth": 0.35,
+   "a0": 1.7,
+   "a1": 2.6,
+   "front": "cream_gloss",
+   "contents": "plates, bowls: over the sink, drip rack inside (Blum Aventos lift-up)"
+  },
+  {
+   "id": "wallcab_hall_wall_04",
+   "wall": "hall wall (over the sink run)",
+   "kind": "wall solid",
+   "width": 0.4,
+   "height": 0.84,
+   "depth": 0.35,
+   "a0": 2.6,
+   "a1": 3.0,
+   "front": "cream_gloss",
+   "contents": "cleaning, tea towels (Blum Aventos lift-up)"
+  },
+  {
+   "id": "wallcab_end_wall_01",
+   "wall": "end wall (over the counter, in place of the picture)",
+   "kind": "wall solid",
+   "width": 0.8,
+   "height": 0.84,
+   "depth": 0.35,
+   "a0": 1.57,
+   "a1": 2.37,
+   "front": "cream_gloss",
+   "contents": "coffee, tea, cups (Blum Aventos lift-up)"
+  },
+  {
+   "id": "tall_end_wall_01",
+   "wall": "far corner (window wall / end wall)",
+   "kind": "tall (corner, triangular)",
+   "width": 0.453,
+   "height": 2.35,
+   "depth": 0.99,
+   "a0": 0.0,
+   "a1": 0.99,
+   "front": "taupe_matt, one diagonal door in 2 leaves (453 wide)",
+   "hinge": "both leaves hinged at the window-run end (d 6.94, w 0.67, 50 mm proud of the worktop) on wide-angle 45\u00b0 corner hinges; the door folds back 125\u00b0 over the floor in front of the window run, its tip sweeps to w 1.12, so the end counter starts at w 1.25",
+   "contents": "plan: window-wall side 320, end-wall side 990, diagonal front 453; lower leaf 0.15-1.51: brooms or tall bottles, 2 shelves; upper leaf 1.51-2.35: rarely used items; triangular shelves"
+  },
+  {
+   "id": "tall_hall_wall_01",
+   "wall": "hall wall (beside door H)",
+   "kind": "tall (water heater)",
+   "width": 0.6,
+   "height": 2.35,
+   "depth": 0.6,
+   "a0": 3.0,
+   "a1": 3.6,
+   "front": "taupe_matt, 2 doors",
+   "hinge": "both doors hinged at w 3.60 (door-H side): they open to the left as you face them (owner's video)",
+   "contents": "lower door 0.15-1.51: brooms, mop, ironing board, cleaning; upper door 1.51-2.35: the water heater (electric, ASSUMED \u2264 60 L, \u00d8 \u2264 0.50 x \u2264 0.78 h), ventilated top slot; the wall's pipe chase runs in a 50 mm service void behind the back panel"
+  },
+  {
+   "id": "tall_end_wall_fridge_housing",
+   "wall": "end wall",
+   "kind": "fridge housing",
+   "width": 1.65,
+   "height": 1.95,
+   "depth": 0.7,
+   "a0": 2.37,
+   "a1": 4.02,
+   "front": "3 taupe side panels to 1.95, open above",
+   "contents": "F1 + F2 free-standing; no cupboard over the fridges (owner): open to the ceiling for air"
+  },
+  {
+   "id": "island_north_01",
+   "wall": "island (cooking side)",
+   "kind": "fridge_drawers",
+   "width": 0.6,
+   "height": 0.67,
+   "depth": 0.58,
+   "a0": 1.96,
+   "a1": 2.56,
+   "front": "taupe_matt",
+   "contents": "2 integrated fridge drawers (triangle)"
+  },
+  {
+   "id": "island_north_02",
+   "wall": "island (cooking side)",
+   "kind": "drawers3",
+   "width": 0.9,
+   "height": 0.67,
+   "depth": 0.58,
+   "a0": 2.56,
+   "a1": 3.46,
+   "front": "taupe_matt",
+   "contents": "cutlery / utensils, pans, lids"
+  },
+  {
+   "id": "island_north_03",
+   "wall": "island (cooking side)",
+   "kind": "drawers3",
+   "width": 0.9,
+   "height": 0.67,
+   "depth": 0.58,
+   "a0": 3.46,
+   "a1": 4.36,
+   "front": "taupe_matt",
+   "contents": "cutlery / utensils, pans, lids"
+  },
+  {
+   "id": "island_north_04",
+   "wall": "island (cooking side)",
+   "kind": "drawers3",
+   "width": 0.6,
+   "height": 0.67,
+   "depth": 0.58,
+   "a0": 4.36,
+   "a1": 4.96,
+   "front": "taupe_matt",
+   "contents": "cutlery / utensils, pans, lids"
+  },
+  {
+   "id": "island_south_fluted",
+   "wall": "island (stool side)",
+   "kind": "fluted panel",
+   "width": 3.06,
+   "height": 0.67,
+   "depth": 0.032,
+   "a0": 1.93,
+   "a1": 4.99,
+   "front": "taupe_matt fluted 32 mm pitch, 7 mm deep",
+   "contents": "(closed: knee space under the 0.35 overhang)"
+  },
+  {
+   "id": "bench_1w",
+   "wall": "sitting-room wall (owner's 1W spot)",
+   "kind": "built-in bench sofa",
+   "width": 1.6,
+   "height": 0.47,
+   "depth": 0.55,
+   "a0": 1.9,
+   "a1": 3.5,
+   "front": "taupe_matt: pair of 250 doors, 2 drawers 600, pair of 250 doors; walnut top 30 mm",
+   "hinge": "each pair opens from the middle (outer hinges)",
+   "contents": "seat 0.47 (cushion 80 mm on the walnut board at 0.39); storage: table linen, trays, kids' things; 4 loose cushions 360-400"
+  }
+ ],
+ "lights": [
+  {
+   "id": "L1",
+   "name": "Ceiling cylinders",
+   "nodes": "light_down_01..11",
+   "qty": 11,
+   "pos": "see plan",
+   "h": "3.06 bottom (surface)",
+   "cct": "2700 K",
+   "cri": "95",
+   "beam": "36\u00b0",
+   "lm": "650 lm each",
+   "scenes": "Cooking 100 \u00b7 Daytime 0-30 \u00b7 Evening 20"
+  },
+  {
+   "id": "L2",
+   "name": "Island pendants, ribbed amber glass",
+   "nodes": "light_pendant_1..3",
+   "qty": 3,
+   "pos": "d [2.56, 3.46, 4.36], w 2.42",
+   "h": "1.66 bottom (0.75 over the slab)",
+   "cct": "2400 K",
+   "cri": "95",
+   "beam": "diffuse 360\u00b0",
+   "lm": "400 lm each",
+   "scenes": "Cooking 70 \u00b7 Daytime 0 \u00b7 Evening 40"
+  },
+  {
+   "id": "L3",
+   "name": "Light line along B4",
+   "nodes": "light_line_B4",
+   "qty": 1,
+   "pos": "d 5.12-5.17 (1 cm off B4's west face), w 0.30-3.95",
+   "h": "2.71-2.75 on 3 rods from the ceiling slab; top below B4's worst 2.78, nothing fixed to the beam",
+   "cct": "3000 K",
+   "cri": "90",
+   "beam": "110\u00b0 diffused",
+   "lm": "800 lm/m",
+   "scenes": "Cooking 60 \u00b7 Daytime 30 \u00b7 Evening 50"
+  },
+  {
+   "id": "L4",
+   "name": "Under-cabinet strips",
+   "nodes": "light_under_wallcab*",
+   "qty": 4,
+   "pos": "window wall d 0.37-1.23 and 4.24-6.91, hall wall w 0.37-2.98, end wall w 1.59-2.35; 0.25 from the wall",
+   "h": "1.51",
+   "cct": "3000 K",
+   "cri": "95",
+   "beam": "120\u00b0",
+   "lm": "900 lm/m",
+   "scenes": "Cooking 100 \u00b7 Daytime 60 \u00b7 Evening 30"
+  },
+  {
+   "id": "L5",
+   "name": "Hood task light",
+   "nodes": "light_hood_task",
+   "qty": 1,
+   "pos": "d 1.42-2.18",
+   "h": "1.61",
+   "cct": "3000 K",
+   "cri": "95",
+   "beam": "wide",
+   "lm": "2 x 400 lm",
+   "scenes": "Cooking 100 \u00b7 Daytime 0 \u00b7 Evening 0"
+  },
+  {
+   "id": "L6",
+   "name": "Uplight on the 2.35 tops",
+   "nodes": "light_up_*",
+   "qty": 5,
+   "pos": "corner unit, heater unit, wall cupboards (window wall x 2, hall wall)",
+   "h": "2.35 (on top, facing up)",
+   "cct": "2700 K",
+   "cri": "90",
+   "beam": "120\u00b0",
+   "lm": "500 lm/m",
+   "scenes": "Cooking 30 \u00b7 Daytime 0 \u00b7 Evening 70"
+  },
+  {
+   "id": "L7",
+   "name": "Display cabinet inside",
+   "nodes": "light_wallcab_window_wall_03_inside",
+   "qty": 1,
+   "pos": "d 5.14-5.71",
+   "h": "2.32",
+   "cct": "2700 K",
+   "cri": "95",
+   "beam": "120\u00b0",
+   "lm": "300 lm/m",
+   "scenes": "Cooking 30 \u00b7 Daytime 30 \u00b7 Evening 80"
+  },
+  {
+   "id": "L8",
+   "name": "Toe-kick and island glow",
+   "nodes": "light_toe_*, light_island_slab",
+   "qty": 6,
+   "pos": "the three runs, the island plinth, the bench plinth + under the slab",
+   "h": "0.01 / 0.83",
+   "cct": "2700 K",
+   "cri": "90",
+   "beam": "120\u00b0",
+   "lm": "200 lm/m",
+   "scenes": "Cooking 0 \u00b7 Daytime 0 \u00b7 Evening 60 (night path 10)"
+  },
+  {
+   "id": "L9",
+   "name": "Picture light",
+   "nodes": "light_painting",
+   "qty": 1,
+   "pos": "over the bench painting",
+   "h": "1.95",
+   "cct": "2700 K",
+   "cri": "97",
+   "beam": "wall-wash",
+   "lm": "350 lm",
+   "scenes": "Cooking 0 \u00b7 Daytime 20 \u00b7 Evening 60"
+  },
+  {
+   "id": "L10",
+   "name": "Hood shelves, under-shelf lines",
+   "nodes": "light_shelf_hood_right_*",
+   "qty": 3,
+   "pos": "d 2.33-2.68, w 0.19",
+   "h": "1.61 / 1.92 / 2.23",
+   "cct": "2700 K",
+   "cri": "95",
+   "beam": "60\u00b0 down",
+   "lm": "250 lm/m",
+   "scenes": "Cooking 40 \u00b7 Daytime 0 \u00b7 Evening 70"
+  }
+ ],
+ "window_run": [
+  [
+   "01",
+   0.0,
+   0.6,
+   "blind"
+  ],
+  [
+   "02",
+   0.6,
+   1.05,
+   "lemans"
+  ],
+  [
+   "03",
+   1.05,
+   1.35,
+   "door"
+  ],
+  [
+   "04",
+   1.35,
+   2.25,
+   "oven"
+  ],
+  [
+   "05",
+   2.25,
+   2.7,
+   "drawers3"
+  ],
+  [
+   "1",
+   2.7,
+   2.71,
+   "filler"
+  ],
+  [
+   "06",
+   2.71,
+   3.21,
+   "drawers2"
+  ],
+  [
+   "07",
+   3.21,
+   3.71,
+   "drawers2"
+  ],
+  [
+   "08",
+   3.71,
+   4.21,
+   "drawers2"
+  ],
+  [
+   "09",
+   4.21,
+   5.11,
+   "drawers3"
+  ],
+  [
+   "2",
+   5.11,
+   5.125,
+   "filler"
+  ],
+  [
+   "10",
+   5.125,
+   5.725,
+   "drawers3"
+  ],
+  [
+   "11",
+   5.725,
+   6.325,
+   "door"
+  ],
+  [
+   "12",
+   6.325,
+   6.625,
+   "door"
+  ],
+  [
+   "13",
+   6.625,
+   6.925,
+   "open"
+  ],
+  [
+   "3",
+   6.925,
+   6.94,
+   "filler"
+  ]
+ ],
+ "hall_run": [
+  [
+   "1",
+   0.62,
+   0.65,
+   "filler"
+  ],
+  [
+   "01",
+   0.65,
+   1.1,
+   "open"
+  ],
+  [
+   "02",
+   1.1,
+   1.7,
+   "dw"
+  ],
+  [
+   "03",
+   1.7,
+   2.6,
+   "sink"
+  ],
+  [
+   "04",
+   2.6,
+   3.0,
+   "bin"
+  ]
+ ],
+ "end_run": [
+  [
+   "01",
+   1.25,
+   1.85,
+   "mwdrawer"
+  ],
+  [
+   "02",
+   1.85,
+   2.3,
+   "drawers3"
+  ],
+  [
+   "1",
+   2.3,
+   2.37,
+   "filler"
+  ]
+ ],
+ "island_run": [
+  [
+   "1",
+   1.93,
+   1.96,
+   "filler"
+  ],
+  [
+   "01",
+   1.96,
+   2.56,
+   "fridge_drawers"
+  ],
+  [
+   "02",
+   2.56,
+   3.46,
+   "drawers3"
+  ],
+  [
+   "03",
+   3.46,
+   4.36,
+   "drawers3"
+  ],
+  [
+   "04",
+   4.36,
+   4.96,
+   "drawers3"
+  ],
+  [
+   "2",
+   4.96,
+   4.99,
+   "filler"
+  ]
+ ],
+ "wallcabs": [
+  [
+   "01",
+   0.35,
+   1.25,
+   "solid"
+  ],
+  [
+   "02",
+   4.225,
+   5.125,
+   "solid"
+  ],
+  [
+   "03",
+   5.125,
+   5.725,
+   "glass"
+  ],
+  [
+   "04",
+   5.725,
+   6.325,
+   "solid"
+  ],
+  [
+   "05",
+   6.325,
+   6.925,
+   "solid"
+  ]
+ ],
+ "wallcabs_hall": [
+  [
+   "01",
+   0.0,
+   0.8,
+   "corner",
+   0.35
+  ],
+  [
+   "02",
+   0.8,
+   1.7,
+   "solid",
+   0.8
+  ],
+  [
+   "03",
+   1.7,
+   2.6,
+   "solid",
+   1.7
+  ],
+  [
+   "04",
+   2.6,
+   3.0,
+   "solid",
+   2.6
+  ]
+ ],
+ "wallcabs_end": [
+  [
+   "01",
+   1.57,
+   2.37,
+   "solid",
+   1.57
+  ]
+ ],
+ "wc_z": [
+  1.51,
+  2.35
+ ],
+ "wc_depth": 0.35,
+ "n_elements": 425,
+ "shell_identical": true,
+ "shell_meshes_checked": 11
+}

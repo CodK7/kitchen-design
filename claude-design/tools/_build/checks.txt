@@ -1,0 +1,133 @@
+PASS  [Shell] Shell geometry identical to base-shell.glb (byte compare of every shell mesh)
+        measured: 11 shell meshes compared
+PASS  [Shell] kitchen-design.usdz contains base-shell.usda unchanged and references it
+        measured: sha256 f874a2eeb0b8 = original f874a2eeb0b8; root layer kitchen-design.usda
+PASS  [Rule 1] Sink centred on the water point (w 2.15 ± 0.05)
+        measured: bowl centre w 2.150; bowl w 1.78-2.52
+PASS  [Rule 1] Hob centred on the gas point (d 1.80 ASSUMED, ± 0.05)
+        measured: hob centre d 1.800
+        note: the gas point's position along the wall is assumption A1 (valid band ≈ d 1.70-2.20)
+PASS  [Rule 1] Hood centred on the gas point (± 0.05)
+        measured: hood centre d 1.800
+PASS  [5.2] Hood at least as wide as the hob
+        measured: hood 1.00 vs hob 0.75 (75 cm, 5 burners)
+PASS  [5.2] Hood 0.65-0.75 above the gas hob
+        measured: 0.70 m (underside 1.61)
+PASS  [Rule 1] Duct reaches the existing duct hole (wall face, centre z 2.50, on the gas axis)
+        measured: duct d 1.80, at the wall w 0.000, z 2.44-2.56; Ø 0.125 for the 11-14 cm hole
+        note: hole diameter/position along the wall: A2 (measure before ordering)
+PASS  [Rule 5] Nothing stands above the 2.35 line (hood/duct and lights excepted)
+        measured: highest: tall_hall_wall_01 at 2.350
+PASS  [Rule 5] Corner tall unit, heater unit, fridge-housing panels and wall cupboards stop at 2.35
+        measured: 2.350
+PASS  [Rule 7] Hood/duct top stays below every beam (no beam over the hob: none along old wall 2)
+        measured: hood top 2.70; nearest beam B4 is 2.6 m away (d 4.91), bottom ≥ 2.78
+PASS  [Rule 7] Light line along B4 hangs below the beam and is not fixed to it
+        measured: line z 2.71-2.75 (B4 worst bottom 2.78), d 5.120-5.170 beside B4's face d 5.11; rods to the slab 0.031 clear of the beam
+PASS  [Rule 7] No object or light enters a beam (B4 at worst-case 2.78, B2, B6)
+        measured: none
+PASS  [Walls] No object cuts into a wall (duct into its existing hole excepted)
+        measured: none
+PASS  [Walls] Window openings clear (nothing built into or standing in front of the glass)
+        measured: clear
+NOTE  [Walls] Loose herb trough on the big-window sill
+        measured: 10 loose planter parts stand on the sill inside the reveal (removable, below 1.09)
+        note: Tile 1 lines the slot-window reveal as a finish
+PASS  [5.2] Worktop 0.90-0.92; worktop and upstand stay under the 1.00 sills
+        measured: worktops [0.91], upstands to 0.99
+PASS  [Rule 6] Nothing in the 1.50-2.35 band over the big window or the hood
+        measured: clear
+        note: owner's reading: 'the window' = the big window
+PASS  [Rule 6] Wall cupboards inside 1.50-2.35, 0.35 deep, on the window wall, the hall wall's sink run and the end-wall counter only (owner, 2026-11-20); none over the fridges
+        measured: window wall d 0.350-6.925 (big window and hood left clear); hall wall w 0.00-3.00; end wall w 1.57-2.37; bottom 1.510, top 2.350; over the fridges: nothing
+        note: Rule 6 allowed the window wall only; the owner asked on 2026-11-20 for cupboards over the sink, round to the hood and one small cupboard beside the fridges
+NOTE  [Rule 6] Wall cupboards over the slot window (owner's decision)
+        measured: slot window d 5.725-6.925 under cupboards 04-05; lit glass cupboard 03 beside them
+PASS  [Rule 3] Island free-standing, clear on all four sides (≥ 0.90), never a peninsula
+        measured: hob side 1.20, sink side 1.22, fridge side 1.41, seat side 1.96
+PASS  [5.2] Cooking aisle, hob side 1.05-1.20
+        measured: 1.20
+PASS  [5.2] Sink-side aisle ≥ 1.20 (dishwasher door opens into it)
+        measured: 1.22
+PASS  [5.2] Aisle between the island and the fridges ≥ 1.20 (fridge doors open into it)
+        measured: 1.41 to the F1/F2 door fronts
+PASS  [5.2] Seat side ≥ 0.90 (to the 1W bench)
+        measured: 1.96 from the slab edge to the bench top; 1.60 behind the stools
+PASS  [Owner] Small bench sofa at the 1W spot (owner's photo: built-in, storage below, loose cushions)
+        measured: centre d 2.70, 1.62 long × 0.57 deep, seat 0.47; between door H's swing (to d 1.59) and door 4's (from d 4.04)
+PASS  [5.2] Every other walkway ≥ 0.90
+        measured: window-wall run–island 1.20; hall-wall run–island 1.22; end-wall run (corner unit, counter, fridges)–island 1.41; hall-wall run–1W bench 1.90; door H passage beside the heater unit 1.95
+        note: runs that touch (window-wall run with the corner unit, window-wall run with the hall-wall run) have no gap between them
+PASS  [5.2] Stools at 60 cm each
+        measured: 5 stools, spacing 0.62
+PASS  [5.2] Knee overhang 0.30-0.40
+        measured: 0.348 (slab edge w 3.02, fluted face w 2.672)
+PASS  [5.2] Stools out of the cooking aisles (all on the seat side)
+        measured: yes
+PASS  [Rule 2] Door H opening and its 1.29 m swing zone clear (opens fully either hand)
+        measured: clear
+        note: door leaves are not drawn (A4)
+PASS  [Rule 2] Door 4 opening and its 1.21 m swing zone clear (opens fully either hand)
+        measured: clear
+PASS  [5.2] Door 4 → door H walkway: 0.90 m band clear
+        measured: clear
+        note: band w 3.99-5.37; nearest stool edge w 3.38
+PASS  [Rule 8] Everything inside the kitchen walls; nothing projects into the passage
+        measured: none
+PASS  [5.2] Work triangle legs 1.2-2.7 (daily fridge = the island's fridge drawers, owner's choice)
+        measured: sink-hob 1.93, hob-fridge 1.32, fridge-sink 1.67
+        note: measured between the front centres
+PASS  [5.2] Work triangle total 4.0-7.9
+        measured: 4.92
+PASS  [5.2] The door 4 → door H path crosses no leg of the triangle
+        measured: triangle reaches w 2.15; the path's nearest point is w 4.44 (bending in front of the bench)
+NOTE  [6] Far-end fridges (weekly store) to the triangle
+        measured: F1 front to hob 5.16, to sink 5.90
+        note: outside the triangle by the owner's choice
+PASS  [5.2] Hob landing ≥ 0.40 on both sides
+        measured: 0.80 (to the corner) / 0.54 (to the window; the worktop runs on under it)
+PASS  [5.2] Sink landing ≥ 0.60 one side and ≥ 0.45 the other
+        measured: 1.16 / 0.48
+PASS  [5.2] Landing ≥ 0.40 beside the fridges and ovens
+        measured: island fridge drawers: the slab above them; F1: 1.27 end-wall worktop on its handle side; oven under the hob: 0.54; microwave drawer E01: the end worktop over it
+NOTE  [5.2] F2 landing
+        measured: F2 shares F1's end worktop (1.27) one door away; island end 1.38 across the aisle
+        note: conflict C7 of the audit: accepted with the owner's fridge position
+PASS  [5.2] Dishwasher next to the sink
+        measured: dishwasher 02 and sink base 03 share an edge (w 1.70)
+PASS  [5.2] Bin pull-out beside the sink
+        measured: bin 04 and sink base 03 share an edge (w 2.60)
+PASS  [5.2] No front hits a fixed object as it opens (doors swing to 90°, drawers pull 0.55)
+        measured: 37 fronts tested
+PASS  [5.2] No appliance or tall-unit door hits another front when both are open
+        measured: 11 appliance/tall fronts, 35 fronts in all, open together: no overlap
+NOTE  [5.2] Fronts whose swing paths cross (each still opens fully when the other is shut)
+        measured: none
+        note: normal at an inside corner
+PASS  [6] F1 door opens past 90° (housing panels stop behind the door's rear face)
+        measured: door rear face d 6.558, panel fronts d 6.560
+PASS  [6] F1 ventilation: rear ≥ 0.05, sides ≥ 0.03, top ≥ 0.10
+        measured: rear 0.050, sides 0.030, top 1.45 (open to the ceiling: no cupboard over the fridges (owner))
+        note: fridge sizes ASSUMED (F1 70×72×175, F2 75×75×185) until the models are known; manufacturer's figures win
+PASS  [6] F2 door opens past 90° (housing panels stop behind the door's rear face)
+        measured: door rear face d 6.528, panel fronts d 6.560
+PASS  [6] F2 ventilation: rear ≥ 0.05, sides ≥ 0.03, top ≥ 0.10
+        measured: rear 0.050, sides 0.030, top 1.35 (open to the ceiling: no cupboard over the fridges (owner))
+        note: fridge sizes ASSUMED (F1 70×72×175, F2 75×75×185) until the models are known; manufacturer's figures win
+PASS  [6] Fridge door swings stay in the kitchen and clear of the island
+        measured: F1 swing to d 5.79, F2 to d 5.71; island end d 5.08
+PASS  [6] Fridges at the far end on the right; tall unit in the far-left corner, clear of the slot window (owner, 2026-11-20)
+        measured: corner unit d 6.940-7.26 (slot window ends d 6.925), w 0.00-0.91; F1 w 2.42-3.12, F2 w 3.20-3.95
+        note: the brief kept the tall unit out of w 0-0.60 because a 0.60 unit there would stand in front of the slot window; the triangular unit's window-wall side is only 0.32
+PASS  [5.2] Standard modules: widths 300-900, bases 560-600 deep, wall units 300-370 deep
+        measured: 30 carcasses + island modules [0.6, 0.9, 0.9, 0.6] + the triangular corner unit (special); base depth 0.60 incl. front, wall units 0.35; fillers 10-70 mm
+PASS  [Rule 4] No small room inside the kitchen; not closed in by cabinets on all sides
+        measured: three walls fitted, the seat side and both doors open; nothing stands free beside door H; the 0.47 high bench at 1W is furniture-height and leaves the door 4 to door H walk 0.90 clear
+NOTE  [Rule 2] Door H screen: the hob is NOT hidden from guests in the big hall (eye 1.60): the owner removed the lantern screen (1Z) on 2026-11-20
+        measured: 719 of 939 sight lines entering through door H reach the hob; 719 reach a pot 18 cm above it
+        note: owner's decision; a slim fin beside door H would hide it again (offered, not built)
+PASS  [Rule 2] Door H screen: the sink is hidden from guests in the big hall (eye 1.60)
+        measured: 0 of 152 sight lines entering through door H reach the sink; 0 reach a pot 18 cm above it
+        note: ray-cast against the real meshes; the heater unit (w 3.00-3.60, to 2.35) stands between door H and the sink
+
+51 PASS · 0 FAIL · 6 NOTE  (kitchen-design.glb)
